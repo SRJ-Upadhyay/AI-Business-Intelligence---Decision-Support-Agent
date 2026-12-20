@@ -1,0 +1,21 @@
+# ---------- Core ----------
+python-dotenv
+pandas>=2.2
+numpy
+openpyxl
+xlrd
+
+# ---------- Machine Learning / Forecasting ----------
+scikit-learn
+statsmodels
+scipy
+
+# ---------- GenAI / Agents ----------
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-google-genai
+langgraph>=1.0.0
+
+# ---------- UI / Visualization ----------
+streamlit
+plotly
