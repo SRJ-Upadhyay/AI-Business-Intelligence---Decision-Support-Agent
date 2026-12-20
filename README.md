@@ -153,10 +153,4 @@ To regenerate the sample data: `python make_sample_data.py`
 
 ---
 
-## ☁️ Deployment (Render)
 
-- Build command: `pip install -r requirements.txt`
-- Start command: `streamlit run app.py --server.port $PORT --server.address 0.0.0.0`
-- Environment variable: `GOOGLE_API_KEY`
-
----
